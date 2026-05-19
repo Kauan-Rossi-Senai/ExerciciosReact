@@ -1,0 +1,28 @@
+.titulo{
+    font-family: monospace;
+    font-size: 2rem;
+}
+.subtitulo{
+    font-size: 1.2rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.imagem{
+    width: 400px;
+    border-radius: 5px;
+    margin-top: 40px;
+}
+.imagem:hover{
+    filter: brightness(0.85);
+    box-shadow: 1px -1px 10px black;    
+
+}
+.imagem:active{
+    filter: brightness(0.95);
+}

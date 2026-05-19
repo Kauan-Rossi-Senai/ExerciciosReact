@@ -1,0 +1,27 @@
+.container-4{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.container-4 button{
+    padding: 10px;
+    border: none;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 5px;
+}
+.container-4 button:hover{
+    filter: brightness(0.85);
+}
+.container-4 button:active{
+    filter: brightness(0.95);
+}
+.container-4 h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.btn-container{
+    display: flex;
+    gap: 20px;
+}

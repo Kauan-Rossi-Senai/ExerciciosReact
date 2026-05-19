@@ -1,0 +1,16 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+hr{
+  margin: 10px 0px;
+  height: 3px;
+  background-color: rgb(120, 194, 255);
+  border: none;
+}
+.card-div{
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  align-items: center;
+}

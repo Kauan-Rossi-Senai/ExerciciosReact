@@ -1,0 +1,25 @@
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    background-color: rgb(255, 255, 209);
+    padding: 20px;
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+.card-text{
+    text-align: center;
+}
+.card img{
+    width: 180px;
+    height: 150px;
+    margin-top: 70px;
+    border-radius: 5px;
+}
+.card h3{
+    font-family: monospace;
+    font-size: 1.3rem;
+}

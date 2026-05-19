@@ -1,0 +1,23 @@
+.btn-mudar{
+    padding: 10px;
+    border: none;
+    background-color: rgb(255, 227, 175);
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-mudar:hover{
+    filter: brightness(0.85);
+}
+.btn-mudar:active{
+    filter: brightness(0.95);
+}
+.container-3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.input-texto{
+    width: 450px;
+    font-size: 1.2rem;
+}
