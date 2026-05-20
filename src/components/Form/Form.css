@@ -1,0 +1,42 @@
+.input-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px
+}
+.input-div{
+    display: flex;
+    flex-direction: column;
+}
+.input-div input{
+    padding: 5px;
+    background-color: rgb(194, 194, 194);
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+.input-div label{
+    font-family: monospace;
+    font-weight: bold;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+    width: 30%;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.2rem;
+}
+.info p{
+    font-family: monospace;
+}
+.info strong{
+    
+}
